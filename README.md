@@ -33,6 +33,8 @@ If you are starting your Java programming journey, check out this beginner-frien
  [Java Collections Framework – List, Set, Queue & Map](topics/java-collections.md)
 
  [Java Exception Handling – try, catch, finally, throw & throws](topics/java-exception-handling.md)
+
+ [Java Practice Questions – 15 Questions for Beginners](topics/java-practice-questions.md)
   
 Explore more beginner-friendly programming and technology tutorials:
 
