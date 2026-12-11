@@ -29,6 +29,8 @@ If you are starting your Java programming journey, check out this beginner-frien
  [Java Basics – Beginner's Learning Guide](topics/java-basics.md)
 
  [Java OOP Concepts – Encapsulation, Inheritance, Polymorphism & Abstraction](topics/java-oop-concepts.md)
+
+ [Java Collections Framework – List, Set, Queue & Map](topics/java-collections.md)
   
 Explore more beginner-friendly programming and technology tutorials:
 
