@@ -26,6 +26,8 @@ If you are starting your Java programming journey, check out this beginner-frien
 
 ## More Programming Tutorials
 
+ [Java Basics – Beginner's Learning Guide](topics/java-basics.md)
+  
 Explore more beginner-friendly programming and technology tutorials:
 
 [Visit DanishSid Blog](https://danishsid.blog/blog/)
