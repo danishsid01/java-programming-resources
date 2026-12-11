@@ -43,3 +43,9 @@ Explore more beginner-friendly programming and technology tutorials:
 ## About
 
 This repository is created for educational purposes to help beginners understand Java programming.
+
+## Contributing
+
+Want to improve this repository? Contributions are welcome!
+
+Please read our [Contribution Guidelines](CONTRIBUTING.md) before submitting changes.
