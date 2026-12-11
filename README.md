@@ -31,6 +31,8 @@ If you are starting your Java programming journey, check out this beginner-frien
  [Java OOP Concepts – Encapsulation, Inheritance, Polymorphism & Abstraction](topics/java-oop-concepts.md)
 
  [Java Collections Framework – List, Set, Queue & Map](topics/java-collections.md)
+
+ [Java Exception Handling – try, catch, finally, throw & throws](topics/java-exception-handling.md)
   
 Explore more beginner-friendly programming and technology tutorials:
 
