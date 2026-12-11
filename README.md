@@ -10,9 +10,11 @@ Welcome! This repository contains useful Java programming resources for beginner
 - Java Variables and Data Types
 - Conditional Statements
 - Loops and Methods
-- Object-Oriented Programming (OOP)
+- Arrays
 - Classes and Objects
-- Inheritance and Polymorphism
+- Inheritance
+- Polymorphism
+- Exception Handling
 
 ## Java Learning Tutorial
 
