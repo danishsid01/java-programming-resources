@@ -1,0 +1,14 @@
+public class VariablesExample {
+    public static void main(String[] args) {
+
+        String name = "Danish";
+        int age = 25;
+        double percentage = 85.5;
+        boolean isStudent = true;
+
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Percentage: " + percentage);
+        System.out.println("Student: " + isStudent);
+    }
+}
