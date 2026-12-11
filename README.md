@@ -27,6 +27,8 @@ If you are starting your Java programming journey, check out this beginner-frien
 ## More Programming Tutorials
 
  [Java Basics – Beginner's Learning Guide](topics/java-basics.md)
+
+ [Java OOP Concepts – Encapsulation, Inheritance, Polymorphism & Abstraction](topics/java-oop-concepts.md)
   
 Explore more beginner-friendly programming and technology tutorials:
 
